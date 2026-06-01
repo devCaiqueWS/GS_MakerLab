@@ -84,8 +84,8 @@ Modelo 3D atualizado com engrenagens no estilo da referência enviada: dentes la
 
 Diagrama e fotos das peças:
 
-- ![Diagrama principal](img/expand.jpeg)
-- ![Peças (vista)](img/peças.jpeg)
+- ![Diagrama principal](images/expand.jpeg)
+- ![Peças (vista)](images/peças.jpeg)
 
 
 
