@@ -80,6 +80,15 @@ Modelo 3D atualizado com engrenagens no estilo da referência enviada: dentes la
 | Engrenagem garra | 12 dentes, externo aprox. 32 mm, espessura 6 mm |
 | Furo padrão de parafuso | M3 = 3.2 mm |
 
+### Diagramas
+
+Diagrama e fotos das peças:
+
+- ![Diagrama principal](img/expand.jpeg)
+- ![Peças (vista)](img/peças.jpeg)
+
+
+
 ### Como abrir no FreeCAD
 
 1. Abra o FreeCAD.
