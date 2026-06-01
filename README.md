@@ -30,6 +30,10 @@ Projeto de braço robótico para simular uma operação de Docking & Retrieval e
 - Alimentação dos servos: 5V
 - GND comum para todos os componentes
 
+## Circuito
+
+![Circuito](images/circuito.png)
+
 ## Comandos do Monitor Serial
 
 - U: sobe o braço
@@ -41,9 +45,6 @@ Projeto de braço robótico para simular uma operação de Docking & Retrieval e
 
 O usuário envia comandos pelo Monitor Serial. O Arduino interpreta o comando e movimenta os servomotores para ângulos específicos. O LED de status pisca sempre que um comando válido é executado.
 
-## Software de Modelagem
-
-O modelo 3D pode ser feito no OpenSCAD, com peças paramétricas para a garra ou elos do braço robótico.
 
 ## Simulador
 
@@ -84,8 +85,8 @@ Modelo 3D atualizado com engrenagens no estilo da referência enviada: dentes la
 
 Diagrama e fotos das peças:
 
-- ![Diagrama principal](images/expand.jpeg)
-- ![Peças (vista)](images/peças.jpeg)
+![Diagrama principal](images/expand.jpeg)
+![Peças (vista)](images/peças.jpeg)
 
 
 
